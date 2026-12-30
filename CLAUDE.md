@@ -40,7 +40,7 @@ Projeto didático / CLI, sem consumidores externos. Release: commit numerado dir
   geral de não comentar código: não remova esses comentários ao editar um arquivo. Código novo
   de um padrão segue o mesmo estilo, com `//` de uma linha acima da classe dizendo o papel dela no
   padrão (contrato, implementação concreta, contexto, cliente, gancho, elo) e acima de cada ponto-chave.
-- Fora os comentários, valem as regras de estilo da skill `java-clean-architecture`: campos e
+- Fora os comentários, valem as regras de estilo da skill `java-mvc-clean-architecture`: campos e
   imports do menor para o maior, nenhuma linha em branco antes de `}`, arquivo terminando no
   último `}` e mensagens de erro terminando em `!`.
 - Um padrão novo ganha seu pacote, sua classe `Exemplo<Padrão>` na lista da `Aplicacao`, um método
